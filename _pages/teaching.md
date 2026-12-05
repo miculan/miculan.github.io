@@ -14,7 +14,7 @@ Currently I am the coordinator of the ["Cybersecurity" track](/faq#faq-on-percor
 ## Current courses
 - [Reti di Calcolatori (Computer Networks)](https://uniud.coursecatalogue.cineca.it/insegnamenti/2024/16019/2017/9999/128) at the BSc in [Computer Science](https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea/informatica/corso/informatica) (Laurea in Informatica) at the University of Udine (2009/10 - current)
 - [Network Security](https://uniud.coursecatalogue.cineca.it/insegnamenti/2024/22729/2020/9999/10644) at the MSc in [Computer Science](https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea-magistrale/informatica/corso/informatica) and at the International MSc in  [Artificial Intelligence & Computer Security](https://www.uniud.it/it/didattica/corsi/area-scientifica/scienze-matematiche-informatiche-multimediali-fisiche/laurea-magistrale/artificial-intelligence-cybersecurity/corso/artificial-intelligence-cybersecurity) (Laurea magistrale double degree) at the University of Udine - University of Klagenfurt (2020/21 - current)
-- *Introduction to Network security* at the [Master in Intelligence and ICT](https://masterintelligenceict.dmif.uniud.it) (2018/19 - current)
+- *Cybersecurity* at the SISSA [Master in Data Management and Curation](https://mdmc-program.it/) (2026/27)
 
 For recurring question about these courses, [check out the FAQs](/faq).  
 See [below](#past-courses) for some past courses.
@@ -29,7 +29,6 @@ See [below](#past-phd-students) for past PhD students.
 
 ## Current MSc students
 - Roberto Van Eeden (AI & Cybersecurity)
-- Xhulia Palaj (AI & Cybersecurity)
 
 See [below](#past-undergraduate-students) for some past undergrad students.
 
@@ -59,6 +58,7 @@ In PhD courses and excellence schools
 - *Systems Biology* at the PhD in Computer Science (2009)
 
 In Master courses
+- *Introduction to Network security* at the [Master in Intelligence and ICT](https://masterintelligenceict.dmif.uniud.it) (2018/19 - 2025/26)
 - *Computer security* at the second level Master in Medical Informatics (2007/08)
 
 In foreign universities and research institutes
